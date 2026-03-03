@@ -1,0 +1,37 @@
+﻿[
+  {
+    "t.tagNumber": "212LT0002",
+    "type(r)": "ASSOCIATED_WITH_TAG",
+    "directionMocToTag": true
+  },
+  {
+    "t.tagNumber": "212UZV-0201",
+    "type(r)": "ASSOCIATED_WITH_TAG",
+    "directionMocToTag": true
+  },
+  {
+    "t.tagNumber": "J-212LT-0002",
+    "type(r)": "ASSOCIATED_WITH_TAG",
+    "directionMocToTag": true
+  },
+  {
+    "t.tagNumber": "J-212LT0002",
+    "type(r)": "ASSOCIATED_WITH_TAG",
+    "directionMocToTag": true
+  },
+  {
+    "t.tagNumber": "J-212LZ0005A",
+    "type(r)": "ASSOCIATED_WITH_TAG",
+    "directionMocToTag": true
+  },
+  {
+    "t.tagNumber": "J-212LZ0005B",
+    "type(r)": "ASSOCIATED_WITH_TAG",
+    "directionMocToTag": true
+  },
+  {
+    "t.tagNumber": "J-212LZ0005C",
+    "type(r)": "ASSOCIATED_WITH_TAG",
+    "directionMocToTag": true
+  }
+]

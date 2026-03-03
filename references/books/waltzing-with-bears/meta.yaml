@@ -1,0 +1,15 @@
+title: "Waltzing with Bears: Managing Risk on Software Projects"
+author: "Tom DeMarco & Timothy Lister"
+slug: "waltzing-with-bears"
+source_file: "inputs/books/Tom DeMarco, Timothy Lister - Waltzing With Bears_ Managing Risk on Software Projects (2003, Dorset House) - libgen.li.pdf"
+pages: 208
+conversion_tool: "llamaparse"
+converted_date: "2026-03-02"
+summary_date: "2026-03-02"
+topics:
+  - risk management
+  - estimation
+  - project management
+  - requirements
+  - scheduling
+ba_relevance: High
